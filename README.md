@@ -46,8 +46,8 @@ Our work spans web applications, business management systems, e-commerce platfor
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>Artificial Intelligence & Intelligent Solutions</h3>
-      AI-powered applications, intelligent workflow automation, and the integration of AI capabilities into digital products and business processes.
+      <h3>Artificial Intelligence Solutions</h3>
+      AI-powered applications, business process automation, and AI integration for digital products and enterprise systems.
     </td>
   </tr>
 </table>
