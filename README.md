@@ -6,7 +6,7 @@
 
 Building practical digital products for businesses, institutions, and growing organisations.
 
-[馃寪 Website](https://innovatedigitalhub.net) &nbsp; 路 &nbsp; [馃捇 GitHub](https://github.com/innovatedigitalhub)
+[🌐 Website](https://innovatedigitalhub.net) &nbsp; · &nbsp; [💻 GitHub](https://github.com/innovatedigitalhub)
 
 <img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20ENGINEERING-232f3e?style=for-the-badge" alt="Focus: Software Engineering" />
 <img src="https://img.shields.io/badge/APPROACH-BUILD%20WITH%20PURPOSE-ff9933?style=for-the-badge" alt="Approach: Build with Purpose" />
@@ -45,41 +45,6 @@ Our work spans web applications, business management systems, e-commerce platfor
     </td>
   </tr>
 </table>
-
-## Selected Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Innovate Connect</h3>
-      WhatsApp Business CRM platform designed to support customer conversations and team workflows.
-      <br/><br/>
-      <sub>CRM 路 WhatsApp Business Platform</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Innovate Smart School</h3>
-      School management solution for administration and student-related workflows.
-      <br/><br/>
-      <sub>Education Technology 路 Management System</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>LandMaster</h3>
-      Land and property management ERP solution.
-      <br/><br/>
-      <sub>ERP 路 Property Management</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Adepa Smart Store</h3>
-      E-commerce marketplace project.
-      <br/><br/>
-      <sub>E-commerce 路 Marketplace</sub>
-    </td>
-  </tr>
-</table>
-
-<sub>Some projects are private, client-owned, or under active development. Public source code is shared only where appropriate.</sub>
 
 ---
 
@@ -120,15 +85,23 @@ Our work spans web applications, business management systems, e-commerce platfor
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
 </p>
 
+### AI & Emerging Technologies
+
+<p>
+  <img src="https://img.shields.io/badge/AI--Assisted%20Software%20Development-7B61FF?style=for-the-badge" alt="AI-assisted software development"/>
+  <img src="https://img.shields.io/badge/AI%20Integration-Learning-6A5ACD?style=for-the-badge" alt="AI integration learning"/>
+</p>
+
+Currently exploring AI concepts and practical ways to integrate AI capabilities into software products. This is a learning and exploration area, not a claim of production AI expertise.
+
 ### Cloud, DevOps & Tools
 
 <p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
 </p>
-
----
 
 ## Engineering Principles
 
