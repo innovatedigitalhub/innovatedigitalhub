@@ -15,19 +15,19 @@ Building practical digital products for businesses, institutions, and growing or
 
 ---
 
-<h2>About Innovate Digital</h2>
+## About Innovate Digital
 
 Innovate Digital is a technology company focused on designing, developing, and delivering software solutions for real-world business and institutional needs.
 
 Our work spans web applications, business management systems, e-commerce platforms, integrations, and mobile-ready solutions. We value maintainable architecture, thoughtful user experience, security, and practical problem-solving.
 
-<h2>What We Do</h2>
+## What We Do
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>Business Applications</h3>
-      CRM, ERP, workflow automation, and operationalsystems.
+      CRM, ERP, workflow automation, and operational management systems.
     </td>
     <td width="50%" valign="top">
       <h3>Education Technology</h3>
@@ -46,7 +46,7 @@ Our work spans web applications, business management systems, e-commerce platfor
   </tr>
 </table>
 
-<h2>Selected Projects</h2>
+## Selected Projects
 
 <table>
   <tr>
@@ -81,37 +81,56 @@ Our work spans web applications, business management systems, e-commerce platfor
 
 <sub>Some projects are private, client-owned, or under active development. Public source code is shared only where appropriate.</sub>
 
-<h2>Technology Stack</h2>
+---
 
-<div align="center">
+## Tech Stack
 
-<strong>Backend & Database</strong><br/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-<img src="https://img.shields.io/badge/REST%20APIs-232f3e?style=for-the-badge" alt="REST APIs"/>
-<img src="https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white" alt="Composer"/>
+### Languages
 
-<br/><br/>
-<strong>Frontend</strong><br/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+</p>
 
-<br/><br/>
-<strong>Mobile</strong><br/>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+### Frontend
 
-<br/><br/>
-<strong>Tools</strong><br/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+</p>
 
-</div>
+### Backend & Databases
 
-<h2>Our Engineering Principles</h2>
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/REST%20APIs-232f3e?style=for-the-badge" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+  <img src="https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white" alt="Composer"/>
+</p>
+
+### Mobile Development
+
+<p>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+</p>
+
+### Cloud, DevOps & Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+</p>
+
+---
+
+## Engineering Principles
 
 - Build around real user and business needs.
 - Use modular, maintainable architecture.
@@ -119,11 +138,11 @@ Our work spans web applications, business management systems, e-commerce platfor
 - Deliver responsive and accessible experiences.
 - Improve products through testing, feedback, and iteration.
 
-<h2>Open Source</h2>
+## Open Source
 
 We believe useful software grows through learning, collaboration, and sharing. We plan to publish selected tools, components, and projects where licensing and client agreements permit.
 
-<h2>Connect With Innovate Digital</h2>
+## Connect With Innovate Digital
 
 <div align="center">
 
