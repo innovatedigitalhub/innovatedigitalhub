@@ -6,7 +6,7 @@
 
 Building practical digital products for businesses, institutions, and growing organisations.
 
-[🌐 Website](https://innovatedigitalhub.net) &nbsp; · &nbsp; [💻 GitHub](https://github.com/innovatedigitalhub)
+[![Website](https://img.shields.io/badge/Website-ff9933?style=for-the-badge&logo=googlechrome&logoColor=white)](https://innovatedigitalhub.net) &nbsp; [![GitHub](https://img.shields.io/badge/GitHub-232f3e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/innovatedigitalhub)
 
 <img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20ENGINEERING-232f3e?style=for-the-badge" alt="Focus: Software Engineering" />
 <img src="https://img.shields.io/badge/APPROACH-BUILD%20WITH%20PURPOSE-ff9933?style=for-the-badge" alt="Approach: Build with Purpose" />
@@ -27,27 +27,31 @@ Our work spans web applications, business management systems, e-commerce platfor
   <tr>
     <td width="50%" valign="top">
       <h3>Business Applications</h3>
-      CRM, ERP, workflow automation, and operational management systems.
+      Custom CRM, ERP, business management systems, and workflow automation tools that streamline operations and improve organisational efficiency.
     </td>
     <td width="50%" valign="top">
       <h3>Education Technology</h3>
-      School administration and student management solutions.
+      Digital platforms for school administration, student information management, academic operations, and efficient coordination of institutional workflows.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>E-commerce Platforms</h3>
-      Online stores, marketplaces, and digital commerce tools.
+      Scalable online stores, multi-vendor marketplaces, and digital commerce platforms supporting product sales, payments, and retail operations.
     </td>
     <td width="50%" valign="top">
-      <h3>APIs & Integrations</h3>
-      Authentication, payment integrations, and connected services.
+      <h3>APIs &amp; Integrations</h3>
+      Secure APIs, third-party integrations, payment connectivity, and system integrations that enable reliable data exchange across platforms.
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3>Artificial Intelligence Solutions</h3>
       AI-powered applications, business process automation, and AI integration for digital products and enterprise systems.
+    </td>
+    <td width="50%" valign="top">
+      <h3>Healthcare Technology</h3>
+      Digital solutions for pharmacy operations, patient engagement, healthcare service delivery, and secure health information management.
     </td>
   </tr>
 </table>
