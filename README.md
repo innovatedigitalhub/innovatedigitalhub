@@ -44,6 +44,12 @@ Our work spans web applications, business management systems, e-commerce platfor
       Authentication, payment integrations, and connected services.
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>Artificial Intelligence & Intelligent Solutions</h3>
+      AI-powered applications, intelligent workflow automation, and the integration of AI capabilities into digital products and business processes.
+    </td>
+  </tr>
 </table>
 
 ---
@@ -84,15 +90,6 @@ Our work spans web applications, business management systems, e-commerce platfor
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
 </p>
-
-### AI & Emerging Technologies
-
-<p>
-  <img src="https://img.shields.io/badge/AI--Assisted%20Software%20Development-7B61FF?style=for-the-badge" alt="AI-assisted software development"/>
-  <img src="https://img.shields.io/badge/AI%20Integration-Learning-6A5ACD?style=for-the-badge" alt="AI integration learning"/>
-</p>
-
-Currently exploring AI concepts and practical ways to integrate AI capabilities into software products. This is a learning and exploration area, not a claim of production AI expertise.
 
 ### Cloud, DevOps & Tools
 
